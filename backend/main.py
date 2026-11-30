@@ -22,7 +22,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "https://YOUR-VERCEL-URL.vercel.app"
+        "https://business-root-ai.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
